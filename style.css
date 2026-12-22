@@ -1,0 +1,213 @@
+/* VINTAGE BLUE PORTFOLIO */
+
+{
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background-color: #F5F1E8;
+    color: #35475B;
+    line-height: 1.8;
+}
+
+/* NAVIGATION */
+
+header {
+    background-color: #F5F1E8;
+    padding: 22px 8%;
+    border-bottom: 1px solid #D9E5EF;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #35475B;
+    font-size: 25px;
+    font-style: italic;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 28px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #526B83;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #9BB6CC;
+}
+
+/* HERO SECTION */
+
+.hero {
+    background-color: #D9E5EF;
+    color: #35475B;
+    min-height: 75vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.welcome {
+    color: #526B83;
+    letter-spacing: 5px;
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: 52px;
+    margin-bottom: 15px;
+    font-weight: normal;
+}
+
+.hero h1 span {
+    color: #526B83;
+    font-style: italic;
+}
+
+.hero h2 {
+    font-size: 21px;
+    font-weight: normal;
+    margin-bottom: 22px;
+}
+
+.description {
+    font-size: 16px;
+    color: #526B83;
+    margin-bottom: 35px;
+}
+
+/* BUTTON */
+
+.btn {
+    display: inline-block;
+    background-color: #526B83;
+    color: #FFFFFF;
+    padding: 12px 32px;
+    text-decoration: none;
+    border: 1px solid #526B83;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #35475B;
+}
+
+/* INTRODUCTION */
+
+.introduction {
+    background-color: #F5F1E8;
+    text-align: center;
+    padding: 75px 25px;
+}
+
+.introduction h2 {
+    color: #35475B;
+    font-size: 29px;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+.introduction p {
+    max-width: 720px;
+    margin: auto;
+    color: #526B83;
+    font-size: 16px;
+}
+
+/* LINKS */
+
+.introduction a {
+    color: #526B83;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #35475B;
+    color: #F5F1E8;
+    text-align: center;
+    padding: 22px;
+    font-size: 13px;
+}
+
+/* TABLET AND MOBILE */
+
+@media screen and (max-width: 768px) {
+
+    header {
+        padding: 18px 5%;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+    .hero {
+        min-height: 65vh;
+        padding: 50px 20px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero h2 {
+        font-size: 18px;
+    }
+
+    .description {
+        font-size: 15px;
+    }
+
+    .introduction {
+        padding: 50px 20px;
+    }
+
+    .introduction h2 {
+        font-size: 24px;
+    }
+}
+
+@media screen and (max-width: 400px) {
+
+    .nav-links {
+        gap: 10px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+}
